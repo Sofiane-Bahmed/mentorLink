@@ -23,4 +23,4 @@ aprenantRouter.get("/mentors/filter/skill",aprenantAutorisation,filtreMentorsBys
 aprenantRouter.get("/mentors/filter/price",aprenantAutorisation,filtreMentorsByPrice)
 aprenantRouter.get("/mentors/filter/",filtreMentors)
 aprenantRouter.get("/mentors/filter/pricing",aprenantAutorisation,filtreMentorsByRating)
-aprenantRouter.post("/mentor/rate",aprenantAutorisation,rateMentor)
+aprenantRouter.post("/rate-mentor",aprenantAutorisation,rateMentor)s
