@@ -186,7 +186,7 @@ export const requestMentoring = async (req, res) => {
 
 // get a specific mentor
 
-export const getSpecificMentor = async (req, res) => {
+export const getMentor = async (req, res) => {
 
   const { mentorId } = req.params;
   try {
