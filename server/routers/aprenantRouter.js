@@ -1,8 +1,9 @@
 import  Express  from "express";
 
 import {viewAprenantProfile,updateApprenantProfile,aprenantSessionHistory,
-    getAvailableMentors,requestMentoring,getSpecificMentor,filtreMentorsByDomain,
-    filtreMentorsByPrice,filtreMentorsByRating,rateMentor, filtreMentorsByskill, filtreMentors, updateAprenantImage }
+    getAvailableMentors,requestMentorings,filtreMentorsByDomain,
+    filtreMentorsByPrice,filtreMentorsByRating,rateMentor, filtreMentorsByskill, filtreMentors, updateAprenantImage, 
+    getMentor}
      from "../controllers/aprenantController.js"
      
 import {aprenantAutorisation, generalAutorisation} from "../middelwares/jwt.js"
@@ -12,15 +13,15 @@ export const aprenantRouter = Express.Router()
 
 
 aprenantRouter.get("/me/:id", generalAutorisation, viewAprenantProfile)
-aprenantRouter.put("/profile/:id",aprenantAutorisation,updateApprenantProfile)
+aprenantRouter.put("/me/profile/:id",aprenantAutorisation,updateApprenantProfile)
 aprenantRouter.put("/image/:id",aprenantAutorisation, upload.single("image"), updateAprenantImage)
 aprenantRouter.get("/session/history/:id",aprenantAutorisation,aprenantSessionHistory)
 aprenantRouter.get("/mentors",getAvailableMentors)
 aprenantRouter.post("/mentors/request",aprenantAutorisation,requestMentoring)
-aprenantRouter.get("/mentor/:id",aprenantAutorisation,getSpecificMentor)
+aprenantRouter.get("/mentor/:id",aprenantAutorisation,getMentor)
 aprenantRouter.get("/mentors/filter/domain",aprenantAutorisation,filtreMentorsByDomain)
 aprenantRouter.get("/mentors/filter/skill",aprenantAutorisation,filtreMentorsByskill)
 aprenantRouter.get("/mentors/filter/price",aprenantAutorisation,filtreMentorsByPrice)
 aprenantRouter.get("/mentors/filter/",filtreMentors)
 aprenantRouter.get("/mentors/filter/pricing",aprenantAutorisation,filtreMentorsByRating)
-aprenantRouter.post("/rate-mentor",aprenantAutorisation,rateMentor)s
+aprenantRouter.post("/rate-mentor",aprenantAutorisation,rateMentor)
