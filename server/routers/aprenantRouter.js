@@ -14,7 +14,7 @@ export const aprenantRouter = Express.Router()
 
 aprenantRouter.get("/me/:id", generalAutorisation, viewAprenantProfile)
 aprenantRouter.put("/me/profile/:id",aprenantAutorisation,updateApprenantProfile)
-aprenantRouter.put("/image/:id",aprenantAutorisation, upload.single("image"), updateAprenantImage)
+aprenantRouter.put("/me/image/:id",aprenantAutorisation, upload.single("image"), updateAprenantImage)
 aprenantRouter.get("/session/history/:id",aprenantAutorisation,aprenantSessionHistory)
 aprenantRouter.get("/mentors",getAvailableMentors)
 aprenantRouter.post("/mentors/request",aprenantAutorisation,requestMentoring)
