@@ -1,7 +1,7 @@
 import  Express  from "express";
 
 import {viewAprenantProfile,updateApprenantProfile,aprenantSessionHistory,
-    getAvailableMentors,requestMentorings,filtreMentorsByDomain,
+    getAvailableMentors,requestMentoring,filtreMentorsByDomain,
     filtreMentorsByPrice,filtreMentorsByRating,rateMentor, filtreMentorsByskill, filtreMentors, updateAprenantImage, 
     getMentor}
      from "../controllers/aprenantController.js"
