@@ -1,7 +1,7 @@
 import  Express  from "express";
 
 import {viewAprenantProfile,updateApprenantProfile,aprenantSessionHistory,
-    getAvailableMentors,requestMentoring,filtreMentorsByDomain,
+    availableMentors,requestMentoring,filtreMentorsByDomain,
     filtreMentorsByPrice,filtreMentorsByRating,rateMentor, filtreMentorsByskill, filtreMentors, updateAprenantImage, 
     getMentor}
      from "../controllers/aprenantController.js"
@@ -16,7 +16,7 @@ aprenantRouter.get("/me/:id", generalAutorisation, viewAprenantProfile)
 aprenantRouter.put("/me/profile/:id",aprenantAutorisation,updateApprenantProfile)
 aprenantRouter.put("/me/image/:id",aprenantAutorisation, upload.single("image"), updateAprenantImage)
 aprenantRouter.get("/me/session/history/:id",aprenantAutorisation,aprenantSessionHistory)
-aprenantRouter.get("/mentors",getAvailableMentors)
+aprenantRouter.get("/mentors",availableMentors)
 aprenantRouter.post("/mentors/request",aprenantAutorisation,requestMentoring)
 aprenantRouter.get("/mentor/:id",aprenantAutorisation,getMentor)
 aprenantRouter.get("/mentors/filter/domain",aprenantAutorisation,filtreMentorsByDomain)

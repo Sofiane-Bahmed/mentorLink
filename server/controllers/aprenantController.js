@@ -136,7 +136,7 @@ export const aprenantSessionHistory = async (req, res) => {
 
 // Consulter la liste des mentors disponibles 
 
-export const getAvailableMentors = async (req, res) => {
+export const availableMentors = async (req, res) => {
   try {
     // Find all the mentors who are available
 
