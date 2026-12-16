@@ -65,7 +65,7 @@ export const updateApprenantProfile = async (req, res) => {
 
 // modifier son photo de profil
 
-export const updateAprenantImage = async (req, res) => {
+export const aprenantImage = async (req, res) => {
 
   try {
     const { aprenantId } = req.params;

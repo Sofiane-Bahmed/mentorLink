@@ -2,7 +2,7 @@ import  Express  from "express";
 
 import {viewAprenantProfile,updateApprenantProfile,aprenantSessionHistory,
     availableMentors,requestMentoring,filtreMentorsByDomain,
-    filtreMentorsByPrice,filtreMentorsByRating,rateMentor, filtreMentorsByskill, filtreMentors, updateAprenantImage, 
+    filtreMentorsByPrice,filtreMentorsByRating,rateMentor, filtreMentorsByskill, filtreMentors, aprenantImage, 
     getMentor}
      from "../controllers/aprenantController.js"
      
@@ -14,7 +14,7 @@ export const aprenantRouter = Express.Router()
 
 aprenantRouter.get("/me/:id", generalAutorisation, viewAprenantProfile)
 aprenantRouter.put("/me/profile/:id",aprenantAutorisation,updateApprenantProfile)
-aprenantRouter.put("/me/image/:id",aprenantAutorisation, upload.single("image"), updateAprenantImage)
+aprenantRouter.put("/me/image/:id",aprenantAutorisation, upload.single("image"), aprenantImage)
 aprenantRouter.get("/me/session/history/:id",aprenantAutorisation,aprenantSessionHistory)
 aprenantRouter.get("/mentors",availableMentors)
 aprenantRouter.post("/mentors/request",aprenantAutorisation,requestMentoring)
