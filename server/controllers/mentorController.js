@@ -1,8 +1,5 @@
 
 import { v2 as cloudinary } from 'cloudinary';
-import multer from 'multer';
-import path from 'path';
-import fs from 'fs';
 
 import { Aprenant } from "../models/aprenant.js";
 import { Mentor } from "../models/mentor.js"
@@ -10,7 +7,7 @@ import { Session } from "../models/session.js";
 
 // consulter son profil
 
-export const viewMentorProfile = async (req, res) => {
+export const mentorProfile = async (req, res) => {
   try {
     const { mentorId } = req.params;
     const mentor = await Mentor.findById(mentorId).populate('userInherit');

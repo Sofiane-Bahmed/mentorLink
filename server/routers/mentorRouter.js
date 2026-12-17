@@ -1,7 +1,7 @@
 import Express from "express";
 
 import {
-    viewMentorProfile, updateMentorProfile,
+    mentorProfile, updateMentorProfile,
     mentorSessionHistory,
     aprenantProgress,
     getSpecificAprentice,
@@ -12,7 +12,7 @@ import { upload } from "../middelwares/multer.js"
 
 export const mentorRouter = Express.Router()
 
-mentorRouter.get("/me/:id", viewMentorProfile)
+mentorRouter.get("/me/:id", mentorProfile)
 mentorRouter.put("/me/profile/:id", mentorAutorisation, updateMentorProfile)
 mentorRouter.put("/me/image/:id", mentorAutorisation, upload.single("image"), updateMentorImage)
 mentorRouter.get("/Aprentice/:id", mentorAutorisation, getSpecificAprentice)
