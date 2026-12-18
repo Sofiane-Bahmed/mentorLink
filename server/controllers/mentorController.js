@@ -79,7 +79,7 @@ export const updateMentorProfile = async (req, res) => {
 
 // modifier son profilImage 
 
-export const updateMentorImage = async (req, res) => {
+export const mentorImage = async (req, res) => {
 
   try {
     const { mentorId } = req.params;
