@@ -4,7 +4,7 @@ import {
     mentorProfile, updateMentorProfile,
     mentorSessionHistory,
     aprenantProgress,
-    getSpecificAprentice,
+    getAprentice,
     mentorImage
 } from "../controllers/mentorController.js"
 import { mentorAutorisation } from "../middelwares/jwt.js"
@@ -15,6 +15,6 @@ export const mentorRouter = Express.Router()
 mentorRouter.get("/me/:id", mentorProfile)
 mentorRouter.put("/me/profile/:id", mentorAutorisation, updateMentorProfile)
 mentorRouter.put("/me/image/:id", mentorAutorisation, upload.single("image"), mentorImage)
-mentorRouter.get("/Aprentice/:id", mentorAutorisation, getSpecificAprentice)
+mentorRouter.get("/Aprentice/:id", mentorAutorisation, getAprentice)
 mentorRouter.get("/session/history/:id", mentorAutorisation, mentorSessionHistory)
 mentorRouter.post("/Progress", mentorAutorisation, aprenantProgress)
