@@ -5,7 +5,7 @@ import { sendNotification } from '../socket.js';
 
 
 // create a mentorship request
-export const createMentorshipRequest = async (req, res) => {
+export const mentorshipRequest = async (req, res) => {
   try {
     const { aprenantId, mentorId, message } = req.body;
 
