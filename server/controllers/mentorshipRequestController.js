@@ -53,7 +53,7 @@ export const mentorshipRequest = async (req, res) => {
 
 // Consulter les demandes de mentorat
 
-export const getMentorshipRequests = async (req, res) => {
+export const mentorshipRequests = async (req, res) => {
 
   const { mentorId } = req.params
   try {

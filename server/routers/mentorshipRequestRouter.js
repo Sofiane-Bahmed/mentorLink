@@ -1,7 +1,7 @@
 import  Express  from "express";
 
 import {acceptMentorshipRequest,rejectMentorshipRequest,
-    getMentorshipRequests,
+    mentorshipRequests,
     getMentorshipRequestsApreant,
     mentorshipRequest,
     getMentorshipRequestById} 
@@ -14,6 +14,6 @@ export const mentorshipRequestRouter  = Express.Router()
 mentorshipRequestRouter.post("/create", aprenantAutorisation, mentorshipRequest)
 mentorshipRequestRouter.post("/accept",mentorAutorisation,acceptMentorshipRequest)
 mentorshipRequestRouter.put("/reject",mentorAutorisation,rejectMentorshipRequest)
-mentorshipRequestRouter.get("/:id",mentorAutorisation,getMentorshipRequests)
+mentorshipRequestRouter.get("/:id",mentorAutorisation,mentorshipRequests)
 mentorshipRequestRouter.get("/aprenant/:id",aprenantAutorisation,getMentorshipRequestsApreant)
 mentorshipRequestRouter.get("/:requestId", getMentorshipRequestById)
