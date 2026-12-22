@@ -2,7 +2,7 @@ import  Express  from "express";
 
 import {acceptMentorshipRequest,rejectMentorshipRequest,
     mentorshipRequests,
-    getMentorshipRequestsApreant,
+    mentorshipRequestsApreant,
     mentorshipRequest,
     getMentorshipRequestById} 
     from "../controllers/mentorshipRequestController.js"
@@ -15,5 +15,5 @@ mentorshipRequestRouter.post("/create", aprenantAutorisation, mentorshipRequest)
 mentorshipRequestRouter.post("/accept",mentorAutorisation,acceptMentorshipRequest)
 mentorshipRequestRouter.put("/reject",mentorAutorisation,rejectMentorshipRequest)
 mentorshipRequestRouter.get("/:id",mentorAutorisation,mentorshipRequests)
-mentorshipRequestRouter.get("/aprenant/:id",aprenantAutorisation,getMentorshipRequestsApreant)
+mentorshipRequestRouter.get("/aprenant/:id",aprenantAutorisation,mentorshipRequestsApreant)
 mentorshipRequestRouter.get("/:requestId", getMentorshipRequestById)
