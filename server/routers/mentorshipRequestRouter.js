@@ -4,7 +4,7 @@ import {acceptMentorshipRequest,rejectMentorshipRequest,
     mentorshipRequests,
     mentorshipRequestsApreant,
     mentorshipRequest,
-    getMentorshipRequestById} 
+    mentorshipRequestById} 
     from "../controllers/mentorshipRequestController.js"
 
 import {aprenantAutorisation, mentorAutorisation} from "../middelwares/jwt.js"   
@@ -16,4 +16,4 @@ mentorshipRequestRouter.post("/accept",mentorAutorisation,acceptMentorshipReques
 mentorshipRequestRouter.put("/reject",mentorAutorisation,rejectMentorshipRequest)
 mentorshipRequestRouter.get("/:id",mentorAutorisation,mentorshipRequests)
 mentorshipRequestRouter.get("/aprenant/:id",aprenantAutorisation,mentorshipRequestsApreant)
-mentorshipRequestRouter.get("/:requestId", getMentorshipRequestById)
+mentorshipRequestRouter.get("/:requestId", mentorshipRequestById)

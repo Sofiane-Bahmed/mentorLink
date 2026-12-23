@@ -100,7 +100,7 @@ export const mentorshipRequestsApreant = async (req, res) => {
 
 
 // get a mentorship request by ID
-export const getMentorshipRequestById = async (req, res) => {
+export const mentorshipRequestById = async (req, res) => {
   try {
     const { requestId } = req.params;
     const mentorshipRequest = await MentorshipRequest.findById(requestId)
