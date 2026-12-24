@@ -44,7 +44,7 @@ export const sendMessage = async (req, res) => {
 };
 
 // recuperer les messages
-export const getMessages = async (req, res) => {
+export const messages = async (req, res) => {
   const { senderId, receiverId } = req.query;
 
   try {
