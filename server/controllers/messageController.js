@@ -61,7 +61,7 @@ export const messages = async (req, res) => {
 };
 
 // recuperer les conversations avec le dernier message et le nombre de messages non lus
-export const getConversations = async (req, res) => {
+export const conversations = async (req, res) => {
   const { userId } = req.params;
   try {
     const conversations = await Message.aggregate([
