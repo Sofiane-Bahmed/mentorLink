@@ -167,7 +167,7 @@ export const markAsRead = async (req, res) => {
 }
 
 // supprimer un message
-export const deleteMessage = async (req, res) => {
+export const message = async (req, res) => {
   const { messageId, userId } = req.body;
   try {
     const message = await Message.findById(messageId);
