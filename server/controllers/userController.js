@@ -8,7 +8,7 @@ import { createToken } from "../middelwares/jwt.js";
 
 //register :
 
-export const createUser = async (req, res) => {
+export const register = async (req, res) => {
   const { userRole, firstName, lastName, mail, password } = req.body;
   const salt = bcrypt.genSaltSync(10);
 
