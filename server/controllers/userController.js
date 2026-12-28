@@ -141,7 +141,7 @@ export const updateUser = async (req, res) => {
 
 // get all users 
 
-export const getAllUsers = async (req, res) => {
+export const users = async (req, res) => {
   try {
     const users = await User.find();
     res.json(users);
