@@ -181,7 +181,7 @@ export const deleteAllUsers = async (req, res) => {
 
 // delete a user 
 
-export const deleteAnUser = async (req, res) => {
+export const deleteUser = async (req, res) => {
   const { userId } = req.params;
   try {
     const user = await User.findByIdAndDelete(userId)

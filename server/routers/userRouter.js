@@ -1,7 +1,7 @@
 import  Express  from "express";
 import  {adminAutorisation}  from "../middelwares/jwt.js";
 import  {register,logIn,logOut,updateUser, users,
-        deleteAllUsers, User, deleteAnUser  }
+        deleteAllUsers, User, deleteUser  }
             from "../controllers/userController.js";
 
 
@@ -15,4 +15,4 @@ userRouter.patch("/:id",adminAutorisation,updateUser )
 userRouter.get("/",users )
 userRouter.get("/:id",adminAutorisation, User )
 userRouter.delete("/",adminAutorisation,deleteAllUsers )
-userRouter.delete("/:id",adminAutorisation, deleteAnUser )
+userRouter.delete("/:id",adminAutorisation, deleteUser )
