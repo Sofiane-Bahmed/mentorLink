@@ -152,7 +152,7 @@ export const users = async (req, res) => {
 
 // get an user 
 
-export const User = async (req, res) => {
+export const user = async (req, res) => {
   const { userId } = req.params;
   try {
     const user = await User.findById(userId)
