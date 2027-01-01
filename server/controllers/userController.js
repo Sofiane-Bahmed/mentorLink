@@ -170,7 +170,7 @@ export const user = async (req, res) => {
 
 // delete all users 
 
-export const deleteAllUsers = async (req, res) => {
+export const deleteUsers = async (req, res) => {
   try {
     await User.deleteMany();
     res.json("all users deleted");
