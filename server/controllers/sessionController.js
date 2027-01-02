@@ -43,7 +43,7 @@ export const launchMentoringSession = async (req, res) => {
 };
 
 // Get session history for a user (Mentor or Aprenant)
-export const getSessionsHistory = async (req, res) => {
+export const sessionsHistory = async (req, res) => {
   try {
     const { userId } = req.params;
     const { role, page = 1, limit = 10, search = "" } = req.query;

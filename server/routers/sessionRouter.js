@@ -1,8 +1,8 @@
 import  Express  from "express";
 
-import {launchMentoringSession, getSessionsHistory} from "../controllers/sessionController.js"
+import {launchMentoringSession, sessionsHistory} from "../controllers/sessionController.js"
 
 export const sessionRouter = Express.Router()
 
 sessionRouter.post("/launch",launchMentoringSession)
-sessionRouter.get("/history/:userId", getSessionsHistory)
+sessionRouter.get("/history/:userId", sessionsHistory)
